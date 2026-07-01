@@ -1,0 +1,6 @@
+[submodule "source-repo"]
+	path = source-repo
+	url = https://github.com/wikinder/wikinder.git
+[submodule "target-repo"]
+	path = target-repo
+	url = git@github.com:wikinder/wikinder.github.io.git
